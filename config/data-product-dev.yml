@@ -1,0 +1,64 @@
+discovery_data:
+  data_wishlist:
+    name: Handbag by RHM
+    id: 13659
+  data_pdp_preloved: https://dev-voila-web.machtwatch.net/products/hermes-signature-16431
+  data_pdp_preloved_oos: https://dev-voila-web.machtwatch.net/products/mythology-16464
+  data_gift_card: 
+  data_gift_card_oos: 
+  data_pdp_oos: Real Madrid Jersey - OOS (AT)
+  data_variant_color: Real Madrid Jersey - UCL 14 (AT)
+  data_pdp_preorder: Versace on the Floor - PreOrder (AT)
+  data_pdp_preorder_oos: Versace Jeans Couture Baroque - PreOrder OOS (AT)
+  data_product_best_seller: Geoff Max - Ishii SS 16 Black Best Seller (AT)
+  data_plp_general_no_banner_featured_product: https://dev-voila-web.machtwatch.net/collections/collection-general-at-without-banner-and-featured-collection-jangan-di-ubah-9802
+  data_plp_general_no_featured_product: https://dev-voila-web.machtwatch.net/collections/collection-general-at-without-featured-collection-jangan-di-ubah-9803 
+  data_plp_general_no_banner: https://dev-voila-web.machtwatch.net/collections/collection-general-at-without-banner-jangan-di-ubah-9866
+  data_plp_general: https://dev-voila-web.machtwatch.net/collections/collection-general-at-jangan-di-ubah-9804
+  data_plp_category: https://dev-voila-web.machtwatch.net/gender/women-s-bags-1906?page=1
+  data_plp_category_no_banner: https://dev-voila-web.machtwatch.net/gender/men-s-bags-1907
+  data_plp_category_no_featured_product: https://dev-voila-web.machtwatch.net/gender/women-s-shoes-2494
+  data_plp_category_no_banner_featured_product: https://dev-voila-web.machtwatch.net/gender/men-s-shoes-2495
+  data_plp_brand: https://dev-voila-web.machtwatch.net/brand/hermes-3055
+  data_plp_brand_no_banner: https://dev-voila-web.machtwatch.net/brand/brand-davi-8900
+  data_plp_brand_no_featured_product: https://dev-voila-web.machtwatch.net/brand/nike-1161
+  data_plp_brand_no_banner_featured_product: https://dev-voila-web.machtwatch.net/brand/brand-davi-8900
+  data_plp_invalid: https://dev-voila-web.machtwatch.net/women-1000
+
+order_data:
+  var1:
+    product: Specs Speedblaze 3 Special Edition (AT)
+    size_40: '40'
+    size_41: '41'
+    size_42: '42'
+  var2:
+    product: Specs Reacto Hydra SS Pro FG 1027 (AT)
+    size_41: '41'
+    size_42: '42'
+    size_43: '43'
+    size_44: '44'
+  non_var1:
+    product: Jersey Newcastle Home 24-25 Limited! (AT)  # Assigned for Voucher Product
+
+checkout_data: 
+  non_var: Non Variant Trifold Wallet Soft Light Caramel Pecan
+  var_1:
+    product: Variant Nike SB Day One
+    variant_38: '38'
+    variant_39: '39'
+    variant_40: '40'
+    variant_41: '41'
+  group_1: VSLING Wallet On Chain Leather Light Blue
+  group_2: VSLING Wallet On Chain Leather Black
+  group_3: VSLING Wallet On Chain Leather Red
+
+voucher_data:
+  voucher_order_100k: ATVOUCHER100K
+  voucher_order_15percent: ATVOUCHER15PERCENT
+  voucher_free_insurance: ATVOUCHERFR33INSUR4NC3
+  voucher_product: ATVOUCHERPR0DUC77
+  
+gift_card_data:
+  gc_bank_transfer: ATBNKTRF100KGCC
+  gc_debit_cc: ATCCDEBIT100KGC
+  gc_virtual_acc: ATVIRTUALACC100KGCC

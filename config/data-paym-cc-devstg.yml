@@ -1,0 +1,65 @@
+expired: 12/30
+cvv: '123'
+password: '112233'
+
+mandiri:
+  debit_3ds: 4097 6611 1111 1113
+  debit_attempt: 4097 6611 1111 1139
+  debit_denied: 4097 6676 7217 8631
+  visa_full: 4617 0069 5974 6656
+  visa_attempt: 4617 0017 4194 2101
+  visa_denied: 4617 0085 6083 1760
+  mastercard_full: 5573 3810 7219 6900
+  mastercard_attempt: 5573 3819 9982 5417
+  mastercard_denied: 5573 3840 4322 4447
+
+cimb:
+  visa_3ds: 4599 2078 8712 2414
+  visa_attempt: 4599 2039 9705 2898
+  visa_denied: 4599 2060 0973 3090	
+  mastercard_3ds: 5481 1698 1883 2479
+  mastercard_attempt: 5481 1671 2103 2563
+  mastercard_denied: 5481 1691 9178 2739
+
+# installment 3 month
+bni:
+  visa_3ds: 4105 0586 8948 1467 
+  visa_attempt: 4105 0525 4151 2148
+  visa_denied: 4105 0541 4854 1363
+  mastercard_3ds: 5264 2210 3887 4659
+  mastercard_attempt: 5264 2249 7176 1016
+  mastercard_denied: 5264 2235 3013 1711
+ 
+# installment 3,6,12 month
+bca: 
+  visa_3ds: 4773 7760 5705 1650
+  visa_attempt: 4773 7738 1098 1190
+  visa_denied: 4773 7752 0201 1809
+  mastercard_3ds: 5229 9031 3685 3172
+  mastercard_attempt: 5229 9073 6430 3610
+  mastercard_denied: 5229 9034 0542 3830
+
+# installment 3,6,12 month
+bri:
+  visa_3ds: 4773 7760 5705 1650
+  visa_attempt:	4773 7738 1098 1190
+  visa_denied: 4365 0286 6251 2583
+  mastercard_3ds: 5229 9031 3685 3172
+  mastercard_attempt: 5229 9073 6430 3610
+  mastercard_denied: 5520 0219 0920 3008
+
+mega:
+  visa_3ds: 4201 9100 0000 0009
+  visa_attempt: 4201 9100 0000 0017
+  visa_denied: 4201 9100 0000 0025
+  mastercard_3ds: 5221 0300 0000 0009
+  mastercard_attempt: 5221 0300 0000 0017
+  mastercard_denied: 5221 0300 0000 0025
+
+maybank:
+  visa_3ds: 4055 7720 2603 6004
+  visa_attempt: 4055 7713 3514 4012
+  visa_denied: 4055 7796 2846 0474
+  mastercard_3ds: 5520 0867 5210 2334
+  mastercard_attempt: 5520 0867 7490 8452
+  mastercard_denied: 5520 0883 1465 3770

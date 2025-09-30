@@ -1,0 +1,75 @@
+discovery_data:
+  data_wishlist:
+    name: Handbag by RHM
+    id: 54005
+  data_pdp_preloved: https://stg-voila-web.machtwatch.net/products/bayern-leverkusen-54677
+  data_pdp_preloved_oos: https://stg-voila-web.machtwatch.net/products/hermes-signature-54676
+  data_gift_card: 
+  data_gift_card_oos: 
+  data_pdp_oos: Real Madrid Jersey - OOS (AT)
+  data_variant_color: Real Madrid Jersey - UCL 14 (AT)
+  data_pdp_preorder: Versace on the Floor - PreOrder (AT)
+  data_pdp_preorder_oos: Versace Jeans Couture Baroque - PreOrder OOS (AT)
+  data_product_best_seller: Geoff Max - Ishii SS 16 Black Best Seller (AT)
+  data_plp_general_no_banner_featured_product: https://stg-voila-web.machtwatch.net/collections/plp-general-at-without-banner-featured-product-4899
+  data_plp_general_no_featured_product: https://stg-voila-web.machtwatch.net/collections/plp-general-without-featured-product-4900
+  data_plp_general_no_banner: https://stg-voila-web.machtwatch.net/collections/plp-general-at-without-banner-4898
+  data_plp_general: https://stg-voila-web.machtwatch.net/collections/plp-general-at-with-banner-featured-product-4901
+  data_plp_category: https://stg-voila-web.machtwatch.net/gender/women-s-bags-1241
+  data_plp_category_no_banner: https://stg-voila-web.machtwatch.net/gender/women-s-shoes-1507
+  data_plp_category_no_featured_product: https://stg-voila-web.machtwatch.net/gender/men-s-bags-1243
+  data_plp_category_no_banner_featured_product: https://stg-voila-web.machtwatch.net/gender/men-s-shoes-1508
+  data_plp_brand: https://stg-voila-web.machtwatch.net/brand/balmain-610
+  data_plp_brand_no_banner: https://stg-voila-web.machtwatch.net/brand/nike-830
+  data_plp_brand_no_featured_product: https://stg-voila-web.machtwatch.net/brand/hermes-607
+  data_plp_brand_no_banner_featured_product: https://stg-voila-web.machtwatch.net/brand/acme-de-la-vie-924
+  data_plp_invalid: https://stg-voila-web.machtwatch.net/women-1000
+  
+order_data:
+  var1:
+    product: Ortuseight Hyperfuse 2.1 White Navy (AT)
+    size_40: '40'
+    size_41: '41'
+    size_42: '42'
+  var2:
+    product: Specs Reacto Hydra SS Pro FG 1027 (AT)
+    size_41: '41'
+    size_42: '42'
+    size_43: '43'
+    size_44: '44'
+  var3:
+    product: NB New Balance 1300 RC
+    size_40: '41'
+    size_41: '42'
+    size_42: '43'
+  var4:
+    product: New Balance Run Mens T-Shirt
+    size_41: XS
+    size_42: S
+    size_43: M
+    size_44: L
+  non_var1:
+    product: Jersey Newcastle Home 24-25 Limited! (AT) # Assigned for Voucher Product
+
+checkout_data: 
+  non_var: '[Automation - Jangan Dipakai] Non Variant Trifold Wallet Soft Light Caramel Pecan'
+  var_1:
+    product: '[Automation - Jangan Dipakai] Variant Nike SB Day One'
+    variant_38: '38'
+    variant_39: '39'
+    variant_40: '40'
+    variant_41: '41'
+  group_1: '[Automation - Jangan Dipakai] VSLING Wallet On Chain Leather Light Blue'
+  group_2: '[Automation - Jangan Dipakai] VSLING Wallet On Chain Leather Black'
+  group_3: '[Automation - Jangan Dipakai] VSLING Wallet On Chain Leather Red'
+
+voucher_data:
+  voucher_order_100k: ATVOUCHER100K
+  voucher_order_15percent: ATVOUCHER15PERCENT
+  voucher_free_insurance: ATVOUCHERFR33INSUR4NC3
+  voucher_product: ATVOUCHERPR0DUC7
+  
+gift_card_data:
+  gc_bank_transfer: ATBNKTRF100KGC
+  gc_debit_cc: ATCCDEBIT100KGC
+  gc_virtual_acc: ATVIRTUALACC100KGC

@@ -1,0 +1,80 @@
+domain-report: voila-uf-dev
+domain-name: Voila UF Automation
+web:
+  gql: https://gql-router.voila.id
+  rest: 
+    host:
+      auth: https://auth.voila.id
+    basic_auth:
+      username: c231ed75d7dcc166.dev-voila-android
+      password: 52ca1ba87e002de2d25d6bc062c782bd
+  voila_homepage:
+    url: https://voila.id
+    path:
+      login: /account/login
+
+xms:
+  account:
+    email: qa@machtwatch.co.id
+    password: qamachtwatch
+    password_api_token: '112270956276060929091'
+  host: https://api-xms.voila.id
+  voucher_host: https://voucher-api.voila.id
+  endpoints:
+    auth_login: /api/v1/xms/auth/login
+    product_db: /api/v1/xms/product
+    voucher: /api/v1/xms/vouchers
+    update_voucher: /api/v1/xms/voucher/update
+
+account:
+  data_discovery:
+    username: angsukalakacus@solarnyx.com
+    password: prodUF99
+  data_empty_wishlist:
+    username: se@grr.la
+    password: ufvoilaAT00
+  data_1:
+    username: ma@grr.la
+    password: ufvoilaAT00
+  data_max_qty:
+    username: jo@grr.la
+    password: ufvoilaAT00
+  data_max_item_cart:
+    username: ufvoila.at01@mailsac.com
+    password: ufvoilaAT01
+  data_shopping_bag:
+    username: ufvoila.at02@mailsac.com
+    password: ufvoilaAT02
+  data_discovery_plp:
+    username: qa.asics@mailinator.com
+    password: Adminabcde11    
+  # DATA GMAIL
+  data_gmail_01:
+    username: voilauf.at01@gmail.com
+    password: '!voilaUFautomation01'
+  data_gmail_02:
+    username: voilauf.at02@gmail.com
+    password: '!voilaUFautomation02'
+  data_gmail_forgot_password:
+    username: voila.forgotpass01@gmail.com
+    password: '!voilaUFautomation01'
+
+order_hist:
+  data_cc_debit:
+    username: ufvoila.at03@openmail.pro
+    password: ufvoilaAT03
+  data_bank_transfer:
+    username: ufvoila.at04@openmail.pro
+    password: ufvoilaAT04
+  data_va:
+    username: ufvoila.at05@rover.info
+    password: ufvoilaAT05
+
+critical_test:
+  username: criticaltest.voila@mailinator.com
+  password: ufvoilaAT00
+
+account_platform:
+  data_1:
+    username: ufvoila.at06@rover.info
+    password: ufvoilaAT06

@@ -1,0 +1,86 @@
+discovery_data:
+  data_wishlist:
+    name: Baroncelli II Automatic Silver Dial Stainless Steel Strap
+    id: 812
+  data_pdp_preloved_oos: https://voila.id/products/pinko-beloved-47557
+  data_pdp_preloved: https://voila.id/products/automation-bayern-leverkusen-46134
+  data_gift_card: 
+  data_gift_card_oos: 
+  data_pdp_oos: Bi-Elastic Embroidery Sleeveless Short T-Shirt White
+  data_variant_color: Grace Baguette Bag Beige
+  data_pdp_preorder: '[Automation] Jersey Rafa Sport - Preorder'
+  data_pdp_preorder_oos: 30 Montaigne Bag Oblique Jacquard Blue
+  data_product_best_seller: '[Automation] Nike Sportswear Premium'
+  data_plp_general_no_banner_featured_product: https://voila.id/collections/belts-637
+  data_plp_general_no_featured_product: https://voila.id/collections/prime-picks-630
+  data_plp_general_no_banner: https://voila.id/collections/all-collection-730
+  data_plp_general: 
+  data_plp_category: https://voila.id/gender/women-s-bags-315
+  data_plp_category_no_banner: 
+  data_plp_category_no_featured_product: https://voila.id/gender/men-s-shoes-510
+  data_plp_category_no_banner_featured_product: https://voila.id/gender/women-s-beauty-313
+  data_plp_brand: https://voila.id/brand/saint-laurent-216
+  data_plp_brand_no_banner: 
+  data_plp_brand_no_featured_product: https://voila.id/brand/herno-1998
+  data_plp_brand_no_banner_featured_product: 
+  data_plp_invalid: https://voila.id/collections/76391
+
+order_data:
+  var1:
+    product: '[Automation] Jersey Real Madrid'
+    size_40: M
+    size_41: L
+    size_42: XL
+  var2:
+    product: '[Automation] Houston Rocket Swingman Jersey'
+    size_41: L
+    size_42: XL
+    size_43: XXL
+    size_44: XXXL
+  var3:
+    product: '[Automation] NB New Balance 1300 RC'
+    size_40: '41'
+    size_41: '42'
+    size_42: '43'
+  var4:
+    product: '[Automation] Classic NB Curved Brim Hat'
+    size_41: XS
+    size_42: S
+    size_43: M
+    size_44: L
+  non_var1:
+    product: '[Automation] Jersey Newcastle Home 24-25 Limited!' # Assigned for Voucher Product
+
+checkout_data: 
+  non_var: '[Automation] Jersey 3rd Corinthians'
+  var_1:
+    product: '[Automation] Kipsta Soccer By Decathlon'
+    variant_38: '38'
+    variant_39: '39'
+    variant_40: '40'
+    variant_41: '41'
+  group_1: '[Automation] Jersey 3rd Corinthians'
+  group_2: '[Automation] Kipsta Soccer By Decathlon'
+  group_3: '[Automation] Jersey Newcastle Home 24-25 Limited!'
+
+critical_data:
+  non_var: '[Automation] Jersey Tottenham 2013'
+  var:
+    product: '[Automation] Nike Vapor 16 ELITE FGV8'
+    size_41: '40'
+    size_42: '41'
+    size_43: '42'
+    size_44: '43-OOS'
+
+voucher_data:
+  voucher_order_100k: T3STQ4V0UCH3R100K
+  voucher_order_100k_critical: T3STQ4V0UCH3RCR1TICAL
+  voucher_order_15percent: T3STQ4V0UCH3R15PRCNT
+  voucher_free_insurance: T3STQ4V0UCH3RFR33INSUR4NC33
+  voucher_product: ATVOUCHERPR0DUC7
+  
+gift_card_data:
+  gc_bank_transfer: T3STG1FTC4RD30KBTF
+  gc_debit_cc: T3STG1FTC4RD50KCCDEBIT
+  gc_virtual_acc: T3STG1FTC4RD30KVA
+  gc_critical_test: T3STG1FTC4RD35KBTCRTCL

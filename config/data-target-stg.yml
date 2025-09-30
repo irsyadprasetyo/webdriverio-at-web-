@@ -1,0 +1,81 @@
+domain-report: voila-uf-stg
+domain-name: Voila UF Automation
+web:
+  gql: https://stg-voila-gql-router.machtwatch.net
+  rest: 
+    host:
+      auth: https://stg-voila-auth.machtwatch.net
+    basic_auth:
+      username: 64688c792891c587.stg-voila-android
+      password: b7e4e5505d894ff6544bf9483696c83d
+  voila_homepage:
+    url: https://stg-voila-web.machtwatch.net
+    path:
+      login: /account/login
+
+xms:
+  account:
+    email: qa@machtwatch.co.id
+    password: qamachtwatch
+    password_api_token: '112270956276060929091'
+  host: https://stg-mw-xms.machtwatch.net
+  voucher_host: https://stg-voila-voucher.machtwatch.net
+  account_host: https://dev-voila-account-api.machtwatch.net
+  endpoints:
+    auth_login: /api/v1/xms/auth/login
+    product_db: /api/v1/xms/product
+    voucher: /api/v1/xms/vouchers
+    order: /api/v1/xms/order
+    customer: /api/customer
+
+slack_intergration:
+  url: https://slack.com/api/conversations.history
+  channel:
+    voila_integration_dev:
+      id: C05CPQBV3C7
+
+account:
+  data_discovery:
+    username: qa.voila@yopmail.com
+    password: voilaRevamp123
+  data_empty_wishlist:
+    username: emptywishlist@mailinator.com
+    password: Password123
+  data_1:
+    username: accplatform01@gmail.com
+    password: Voila99!
+  data_max_qty:
+    username: address01@mailinator.com
+    password: ZXasqw12
+  data_max_item_cart:
+    username: address02@mailinator.com
+    password: ZXasqw12
+  data_shopping_bag:
+    username: atshopbags@mailinator.com
+    password: Zxasqw12
+  data_discovery_plp:
+    username: fahimkun@yopmail.com
+    password: Adminabcde11    
+
+order_hist:
+  data_cc_debit:
+    username: se@grr.la
+    password: voilAT88
+  data_bank_transfer:
+    username: ma@grr.la
+    password: ufvoilaAT00
+  data_va:
+    username: jo@grr.la
+    password: ufvoilaAT00
+  # sameday:
+    #   username: jo1@grr.la
+    #   password: ufvoilaAT00
+
+critical_test:
+  username: criticaltest.voila@mailinator.com
+  password: ufvoilaAT00
+
+account_platform:
+  data_1:
+    username: voilatesting123@gmail.com
+    password: Voila99!
